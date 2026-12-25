@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Audixa" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        <item name="android:colorAccent">#A99BF0</item>
+    </style>
+</resources>

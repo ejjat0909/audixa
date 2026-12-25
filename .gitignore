@@ -1,0 +1,11 @@
+*.jks
+*.keystore
+keystore/
+local.properties
+.gradle/
+build/
+app/build/
+app/src/main/assets/voc_ft.onnx
+.idea/
+*.iml
+captures/
